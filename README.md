@@ -1,7 +1,7 @@
 <a href="https://shahariarbijoy.netlify.app">
   <picture>
-    <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/string-small-dark.svg">
-    <source media="(max-width: 1011px)" srcset="assets/string-small-light.svg">
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/string-small-dark.svg">
+    <source media="(max-width: 767px)" srcset="assets/string-small-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/string-dark.svg">
     <img src="assets/string-light.svg" width="100%" alt="A scribble drawn with one long piece of string, next to the words: inside the head of a full-stack AI engineer. Pull the string to visit shahariarbijoy.netlify.app.">
   </picture>
